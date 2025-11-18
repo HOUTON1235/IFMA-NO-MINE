@@ -1,0 +1,3 @@
+.visit-form{ display:flex; flex-direction:column; gap:10px }
+.visit-form input, .visit-form select{ padding:8px; background:#111;border:3px solid #000;color:var(--text) }
+.mc-btn{ padding:10px 14px; border:3px solid #000; background:#2d2d2d; color:#fff; cursor:pointer }

@@ -1,0 +1,31 @@
+@import './styles/variables.css';
+
+.app {
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--text);
+}
+
+/* toggle button positions when sidebar open/closed are set using root class */
+.toggle-button {
+  position: fixed;
+  top: 18px;
+  left: 280px;
+  z-index: 9999;
+  background: var(--btn-bg);
+  color: var(--btn-text);
+  border: 3px solid #000;
+  padding: 8px 12px;
+  font-size: 20px;
+  cursor: pointer;
+  box-shadow: 3px 3px 0 #000;
+  transition: left .25s ease;
+}
+.app.sidebar-closed .toggle-button {
+  left: 18px;
+}
+
+/* small screens */
+@media (max-width: 900px){
+  .toggle-button { left: 18px; }
+}

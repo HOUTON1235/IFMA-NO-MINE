@@ -1,0 +1,16 @@
+.content-wrapper{
+  transition: margin-left .25s ease, width .25s ease;
+  padding: 28px;
+  min-height:100vh;
+  box-sizing:border-box;
+  overflow-x:hidden;
+}
+.content-wrapper.with-sidebar{
+  margin-left:260px;
+  width:calc(100vw - 260px);
+}
+.content-wrapper.full{
+  margin-left:0;
+  width:100vw;
+}
+.page { max-width:1100px;margin:0 auto; }
