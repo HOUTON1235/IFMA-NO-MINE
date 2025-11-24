@@ -16,6 +16,7 @@ export default function Sidebar({ isOpen=true }){
         <Link to="/noticias" className="item">📰 Notícias</Link>
         <Link to="/mapa" className="item">🗺️ Mapa</Link>
         <Link to="/perfil" className="item">👤 Perfil</Link>
+        <Link to="/contato" className="sidebar-item">📞 Contato</Link>
       </nav>
       <div className="sidebar-footer">
         <small>v1.0 • IFMA</small>

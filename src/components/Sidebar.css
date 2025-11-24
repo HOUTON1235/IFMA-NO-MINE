@@ -36,6 +36,6 @@
 .sidebar-footer{ color:#9b9b9b; font-size:12px; text-align:center; padding-top:10px }
 
 @media (max-width:900px){
-  .sidebar{ transform: translateX(-260px); position:fixed; z-index:1000; }
+  .sidebar{ transform: translateX(-900px); position:fixed; z-index:1000; }
   .sidebar.open{ transform: translateX(0); }
 }
